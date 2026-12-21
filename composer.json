@@ -16,7 +16,7 @@
         "symfony/dom-crawler": "^5.2|^6.0|^7.0|^8.0",
         "symfony/http-foundation": "^5.2|^6.0|^7.0|^8.0",
         "symfony/process": "^5.2|^6.0|^7.0|^8.0",
-        "gotenberg/gotenberg-php": "^2.14"
+        "gotenberg/gotenberg-php": "^3.13.0"
     },
     "require-dev": {
         "orchestra/testbench": "^11.0",
